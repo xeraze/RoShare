@@ -10,6 +10,8 @@ The current version focuses on the desktop interface and navigation. It does not
 
 The Exchange action currently opens a visual BSOD-style simulation. It does not trigger a Windows crash, shutdown, or restart. Use `Ctrl+Shift+Q` to close the simulation.
 
+The interface currently uses a text-based placeholder mark. No separate artwork or application icon is included yet.
+
 ## Requirements
 
 - Windows
@@ -34,5 +36,6 @@ The build script publishes a self-contained Windows x64 application.
 - `App.xaml` — application resources and startup
 - `MainWindow.xaml` — main interface
 - `FakeBsodWindow.xaml` — visual simulation window
-- `Assets/` — application artwork
+- `RoShare.csproj` — WPF project configuration
+- `build.ps1` — release build script
 
