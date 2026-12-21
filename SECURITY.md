@@ -1,9 +1,5 @@
 # Security Policy
 
-## About this repository
-
-WPF interface prototype for a Robux exchange concept, written in C#.
-
 ## Supported Versions
 
 Only the latest code on the default branch receives security fixes. Older versions, forks and archived copies are provided as-is.
